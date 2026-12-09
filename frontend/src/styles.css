@@ -387,3 +387,25 @@ body {
   .twin { grid-template-columns: 1fr; }
   .meter-row { grid-template-columns: 1fr; }
 }
+
+.sub {
+  margin: 0.85rem 0 0.45rem;
+  font-size: 1.05rem;
+  font-weight: 650;
+  letter-spacing: 0.02em;
+}
+
+.verdict {
+  margin: 0.55rem 0 0.75rem;
+  padding: 0.5rem 0.7rem;
+  font-size: 0.9rem;
+  border-left: 3px solid currentColor;
+}
+.verdict.ok { color: var(--ok); background: rgba(47, 107, 79, 0.08); }
+.verdict.bad { color: var(--bad); background: rgba(161, 58, 58, 0.08); }
+
+.deck-panel { margin-top: 0.35rem; }
+
+.plain-table tr.mid-write td {
+  background: rgba(196, 92, 42, 0.12);
+}
